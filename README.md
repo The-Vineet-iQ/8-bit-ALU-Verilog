@@ -1,4 +1,4 @@
-<img width="665" height="224" alt="image" src="https://github.com/user-attachments/assets/90f70c65-079d-48b0-8d90-a953dafb57b2" />## 8-Bit Arithmetic Logic Unit (ALU) in Verilog HDL
+## 8-Bit Arithmetic Logic Unit (ALU) in Verilog HDL
 
 An 8-bit Arithmetic Logic Unit (ALU) supporting **15 distinct operations** (arithmetic, bitwise, shift/rotate, logical, relational, and 2's complement negation) along with processor status flags (`Carry`, `Zero`, and `Negative`). Built and verified using a **self-checking testbench** on EDA Playground (Icarus Verilog).
 
