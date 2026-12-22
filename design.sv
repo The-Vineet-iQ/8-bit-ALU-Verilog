@@ -36,11 +36,11 @@ module alu_8bit (
         4'b0111: alu_out = {a[0],a[7:1]};       //SHIFT RIGHT
         4'b1000: alu_out = {a[6:0],a[7]};       //SHIFT LEFT
         4'b1001: alu_out = a&&b; 				//LOGICAL AND
-        4'b1011: alu_out = a||b; 				//LOGICAL OR
-        4'b1100: alu_out = a==b; 				//EQUALITY
-        4'b1101: alu_out = a>b; 				//GREATER THAN
-        4'b1110: alu_out = a<b; 				//LESSER THAN
-        4'b1111: alu_out = (~a+8'b1);       	//2's COMPLEMENT
+        4'b1010: alu_out = a||b; 				//LOGICAL OR
+        4'b1011: alu_out = a==b; 				//EQUALITY
+        4'b1100: alu_out = a>b; 				//GREATER THAN
+        4'b1101: alu_out = a<b; 				//LESSER THAN
+        4'b1110: alu_out = (~a+8'b1);       	//2's COMPLEMENT
         
         default alu_out = 8'b0000_0000;                   
       endcase
