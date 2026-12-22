@@ -171,7 +171,7 @@ module alu_8bit_tb;
       
         
           
-      alu_sel1= 4'b1011;
+      alu_sel1= 4'b1010;
       a1=8'b1111_0101;
       b1=8'b0000_1111;
       #10;
@@ -187,7 +187,7 @@ module alu_8bit_tb;
       
         
          
-      alu_sel1=4'b1100;
+      alu_sel1=4'b1011;
       a1=8'b1111_0101;
       b1=8'b0000_1111;
       #10;
@@ -203,7 +203,7 @@ module alu_8bit_tb;
       
         
            
-      alu_sel1=4'b1101;
+      alu_sel1=4'b1100;
       a1=8'b1111_0101;
       b1=8'b0000_1111;
       #10;
@@ -219,7 +219,7 @@ module alu_8bit_tb;
       
         
           
-      alu_sel1=4'b1110;
+      alu_sel1=4'b1101;
       a1=8'b1011_0101;
       b1=8'b0000_1011;
       #10;
@@ -235,7 +235,7 @@ module alu_8bit_tb;
       
       
       
-      alu_sel1=4'b1111;
+      alu_sel1=4'b1110;
       a1=8'b1011_0101;
       b1=8'b0000_1011;
       #10
