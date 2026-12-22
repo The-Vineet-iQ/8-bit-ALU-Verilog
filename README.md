@@ -1,8 +1,8 @@
-## 8-Bit Arithmetic Logic Unit (ALU) in Verilog HDL
+<img width="665" height="224" alt="image" src="https://github.com/user-attachments/assets/90f70c65-079d-48b0-8d90-a953dafb57b2" />## 8-Bit Arithmetic Logic Unit (ALU) in Verilog HDL
 
 An 8-bit Arithmetic Logic Unit (ALU) supporting **15 distinct operations** (arithmetic, bitwise, shift/rotate, logical, relational, and 2's complement negation) along with processor status flags (`Carry`, `Zero`, and `Negative`). Built and verified using a **self-checking testbench** on EDA Playground (Icarus Verilog).
 
-🔗 **Live Simulation:** [Run on EDA Playground]([(https://www.edaplayground.com/x/TVdn)])
+🔗 **Live Simulation:** [Run on EDA Playground](https://www.edaplayground.com/x/TVdn)
 
 ---
 
@@ -48,9 +48,9 @@ An 8-bit Arithmetic Logic Unit (ALU) supporting **15 distinct operations** (arit
 
 The design is verified using a self-checking testbench (`testbench.sv`) that automatically validates all 15 operations against expected values and reports `VERIFICATION COMPLETE: 15 / 15 TESTS PASSED`.
 
-![EPWave Simulation Waveform](waveform.png)
+![EPWave Simulation Waveform](waveforms.png)
 
 ### How to Run
-1. Open the [EDA Playground link]([Your-EDA-Playground-Link]) or copy `design.sv` and `testbench.sv` into a new playground.
+1. Open the [EDA Playground link](https://www.edaplayground.com/x/TVdn) or copy `design.sv` and `testbench.sv` into a new playground.
 2. Select **SystemVerilog/Verilog** as the language and **Icarus Verilog 12.0** as the simulator.
 3. Check **Open EPWave after run** and click **Run**.
